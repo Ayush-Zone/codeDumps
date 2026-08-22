@@ -1,0 +1,55 @@
+NRF24L01 (Radio Module)
+
+VCC → 3.3V (Do NOT use 5V, as it can damage the module)
+
+GND → GND
+
+CE → Pin 9
+
+CSN → Pin 10
+
+SCK → Pin 13
+
+MOSI → Pin 11
+
+MISO → Pin 12
+
+
+OLED Display (SSD1306, I2C)
+
+VCC → 5V (or 3.3V if required by the display)
+
+GND → GND
+
+SDA → A4 (Arduino SDA)
+
+SCL → A5 (Arduino SCL)
+
+
+Voltage Sensor (Using Voltage Divider)
+
+Resistors:
+
+R1 = 2.2KΩ
+
+R2 = 1KΩ
+
+Connect one end of R1 to Battery +
+
+Connect other end of R1 to A6 (Analog Input on Arduino) and also connect it to one end of R2
+
+Connect other end of R2 to GND
+
+
+Buzzer
+
+Positive (+) → Pin 3
+
+Negative (-) → GND
+
+
+LED (Connection Status Indicator)
+
+Anode (+) → Pin 8 (via a 220Ω resistor)
+
+Cathode (-) → GND
